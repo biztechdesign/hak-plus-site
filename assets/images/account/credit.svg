@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" fill="none">
+  <!-- credit: a payment card and coins -->
+  <g transform="rotate(-7 140 100)"><rect x="36" y="40" width="208" height="130" rx="16" fill="#38A3F5"/><rect x="36" y="62" width="208" height="24" rx="0" fill="#252B70"/><rect x="54" y="104" width="38" height="28" rx="6" fill="#FFC83D"/><rect x="54" y="146" width="70" height="8" rx="4" fill="#FFFFFF"/><circle cx="206" cy="142" r="14" fill="#FF6524"/><circle cx="188" cy="142" r="14" fill="#FFC83D" fill-opacity=".9"/></g>
+  <rect x="212" y="166" width="76" height="18" rx="9" fill="#FFC83D"/>
+  <rect x="212" y="150" width="76" height="18" rx="9" fill="#FFE08A"/>
+  <rect x="212" y="134" width="76" height="18" rx="9" fill="#FFC83D"/>
+  <rect x="212" y="118" width="76" height="18" rx="9" fill="#FFE08A"/>
+  <path d="M228 127h44M228 143h44M228 159h44M228 175h44" stroke="#FF6524" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" fill="none">
+  <!-- returns: an open parcel with a return arrow -->
+  <path d="M52 92l84-34 84 34-84 34z" fill="#FFE08A"/>
+  <path d="M52 92v78l84 38v-82z" fill="#FF7A2F"/>
+  <path d="M220 92v78l-84 38v-82z" fill="#FF6524"/>
+  <path d="M94 75l84 34v26l-16-7v-20L78 82z" fill="#FFD0B5"/>
+  <rect x="66" y="150" width="34" height="8" rx="4" fill="#FFD0B5" transform="rotate(24 66 150)"/>
+  <circle cx="246" cy="70" r="46" fill="#FFFFFF"/>
+  <path d="M226 66h30a14 14 0 0 1 0 28h-16" stroke="#2D3487" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M238 52l-14 14 14 14" stroke="#2D3487" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="252" cy="176" r="20" fill="#1FAE55"/><path d="M243.6 176l6 6.4 11.6-12.8" stroke="#FFFFFF" stroke-width="4.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

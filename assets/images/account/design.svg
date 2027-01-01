@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" fill="none">
+  <!-- design: an artboard with a drawing, colours and a pencil -->
+  <rect x="36" y="28" width="196" height="160" rx="14" fill="#FFFFFF"/>
+  <rect x="50" y="42" width="168" height="132" rx="9" fill="#F1F3FF"/>
+  <circle cx="100" cy="92" r="24" fill="#FFC83D"/>
+  <path d="M64 162l42-46 28 28 26-34 44 52z" fill="#38A3F5"/>
+  <path d="M64 162l42-46 26 46z" fill="#7B5CFF"/>
+  <rect x="50" y="196" width="26" height="12" rx="6" fill="#FF6524"/>
+  <rect x="82" y="196" width="26" height="12" rx="6" fill="#1FAE55"/>
+  <rect x="114" y="196" width="26" height="12" rx="6" fill="#FFC83D"/>
+  <rect x="146" y="196" width="26" height="12" rx="6" fill="#7B5CFF"/>
+  <g transform="rotate(38 252 104)"><rect x="238" y="34" width="28" height="104" rx="4" fill="#FF6524"/><rect x="238" y="34" width="28" height="18" rx="4" fill="#FFD0B5"/><rect x="247" y="52" width="10" height="86" rx="0" fill="#FF7A2F"/><path d="M238 138h28l-14 30z" fill="#FFE08A"/><path d="M247 157h10l-5 11z" fill="#252B70"/></g>
+</svg>

@@ -1,0 +1,65 @@
+
+html { scroll-padding-block-start: calc(var(--hk-header-h-mobile) + var(--hk-space-4)); }
+@media (min-width: 1024px) { html { scroll-padding-block-start: calc(var(--hk-header-h) + 3rem + var(--hk-space-4)); } }
+
+.hp-hero { padding-block: var(--hk-space-6) 0; }
+@media (min-width: 1024px) { .hp-hero { padding-block-start: var(--hk-space-8); } }
+.hp-benefits { padding-block: var(--hk-section-y-compact) 0; }
+.hp-benefits__note { margin-block-start: var(--hk-space-2); }
+
+main > .hk-section { padding-block: var(--hp-section-space); }
+main > .hk-section.hk-section--lg { padding-block: clamp(3rem, 2.2rem + 2.4vw, 5rem); }
+main > .hk-section.hk-section--compact { padding-block: var(--hk-space-6); }
+main .hk-section-head { margin-block-end: var(--hk-space-8); }
+
+
+
+.hp-offer .hk-strip__text { font-weight: var(--hk-weight-regular); }
+.hp-offer #offers-title { font-weight: var(--hk-weight-semibold); }
+
+.hk-product__footer > span.hk-btn { pointer-events: none; }
+
+.is-customer-mode .hk-provisional,
+.is-customer-mode .hk-provisional-credit { display: none !important; }
+
+
+#printing .hp-print-head { max-inline-size: 48rem; margin-inline: auto; margin-block-end: var(--hk-space-8); text-align: center; display: flex; flex-direction: column; gap: var(--hk-space-3); }
+#printing .hk-pstep { margin-block-end: 0; }
+#printing .hp-methods-head { margin-block-start: var(--hk-space-8); }
+#printing .hp-methods { margin-block-start: var(--hk-space-6); }
+@media (min-width: 768px) { #printing .hp-methods-head { margin-block-start: var(--hk-space-10); } }
+#printing .hp-print-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--hk-space-3); margin-block-start: var(--hk-space-8); }
+#printing .hp-print-note { margin-block-start: var(--hk-space-4); text-align: center; }
+
+:root { --hp-section-space: clamp(2rem, 1.6rem + 1.6vw, 3.5rem); }
+.hk-newsletter-band { padding-block-start: calc(var(--hp-section-space) * 2);  }
+.hp-benefits { padding-block: var(--hp-section-space) 0; }
+
+:root { --hp-gap: clamp(2.5rem, 1.1rem + 3.4vw, 4rem); } 
+main > .hk-section, main > .hp-benefits, main > .hk-newsletter-band { padding-block: 0; }
+main > .hp-hero { padding-block-end: 0; }
+main > section + section { margin-block-start: var(--hp-gap); }
+main > .hp-benefits { margin-block-start: var(--hk-space-6); }
+main > .hk-about-band .hk-about-band__inner { padding-block: var(--hk-section-y); }
+.hk-newsletter-band { background: var(--hk-color-surface); } 
+
+main .hk-section-head, .hk-split-head { margin-block-end: var(--hk-space-6); }
+.hk-event-index__main .hk-h2 { margin-block-end: var(--hk-space-3); }
+
+#printing .hk-pstep__head { margin-block-end: 0; }
+#printing .hk-pstep { row-gap: var(--hk-space-8); }
+@media (min-width: 1024px) { #printing .hk-pstep__main, #printing .hk-pstep__visual { align-self: start; } }
+
+main > .hp-hero { padding-block: 0; }
+main > .hp-hero + .hp-benefits { position: relative; z-index: 2; margin-block-start: calc(var(--hk-hero-overlap) * -1); }
+
+
+.hk-bulk-wrap { display: flex; flex-direction: column; min-inline-size: 0; }
+.hk-bulk-wrap > .hk-bulk-card { flex: 1 1 auto; border-end-start-radius: 0; border-end-end-radius: 0; }
+.hk-bulk-strip { position: relative; z-index: 1; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--hk-space-2) var(--hk-space-6); padding: var(--hk-space-4) var(--hk-space-8); border-end-start-radius: var(--hk-banner-radius); border-end-end-radius: var(--hk-banner-radius); background: var(--hk-color-bg-brand-deep); color: var(--hk-color-text-inverse); }
+.hk-bulk-strip__text { display: flex; align-items: center; gap: var(--hk-space-3); margin: 0; font-family: var(--hk-font-heading); font-size: var(--hk-text-body); font-weight: var(--hk-weight-semibold); line-height: 1.4; color: inherit; }
+.hk-bulk-strip__icon { flex: none; color: var(--hk-orange-300); }
+.hk-bulk-strip__link { display: inline-flex; align-items: center; min-block-size: 2.75rem;  gap: var(--hk-space-1); font-weight: var(--hk-weight-semibold); color: var(--hk-orange-300); text-decoration: none; }
+.hk-bulk-strip__link:hover .hk-link__text { text-decoration: underline; text-underline-offset: 0.2em; }
+.hk-bulk-strip__link:focus-visible { outline: 2px solid var(--hk-color-focus-ring-inverse); outline-offset: 2px; border-radius: var(--hk-radius-sm); }
+@media (max-width: 639px) { .hk-bulk-strip { padding: var(--hk-space-4) var(--hk-space-6); } }

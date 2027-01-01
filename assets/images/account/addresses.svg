@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" fill="none">
+  <!-- addresses: a folded map with two pins -->
+  <path d="M34 62l66-24v138l-66 24z" fill="#FFFFFF"/>
+  <path d="M100 38l70 24v138l-70-24z" fill="#F1F3FF"/>
+  <path d="M170 62l66-24v138l-66 24z" fill="#FFFFFF"/>
+  <path d="M48 160c30-36 48 6 74-24s34-48 60-34 26 14 40-6" stroke="#B8BEE5" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="48" y="82" width="36" height="24" rx="6" fill="#8EE4AB"/>
+  <rect x="184" y="140" width="38" height="24" rx="6" fill="#FFE08A"/>
+  <path d="M118 34c-17 0-30 13-30 29 0 21 30 49 30 49s30-28 30-49c0-16-13-29-30-29z" fill="#FF6524"/>
+  <circle cx="118" cy="63" r="11" fill="#FFFFFF"/>
+  <path d="M244 72c-19 0-33 14-33 32 0 23 33 54 33 54s33-31 33-54c0-18-14-32-33-32z" fill="#7B5CFF"/>
+  <circle cx="244" cy="104" r="12" fill="#FFFFFF"/>
+</svg>

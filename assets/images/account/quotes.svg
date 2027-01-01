@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" fill="none">
+  <!-- quotes: a quotation with prices and a speech bubble -->
+  <rect x="48" y="18" width="160" height="186" rx="14" fill="#FFFFFF"/>
+  <rect x="66" y="34" width="78" height="10" rx="5" fill="#252B70"/>
+  <rect x="66" y="51" width="50" height="7" rx="3.5" fill="#B8BEE5"/>
+  <rect x="62" y="72" width="132" height="24" rx="7" fill="#F1F3FF"/><rect x="72" y="81" width="56" height="6" rx="3" fill="#2D3487"/><rect x="154" y="81" width="30" height="6" rx="3" fill="#38A3F5"/>
+  <rect x="62" y="102" width="132" height="24" rx="7" fill="#F1F3FF"/><rect x="72" y="111" width="44" height="6" rx="3" fill="#2D3487"/><rect x="154" y="111" width="30" height="6" rx="3" fill="#7B5CFF"/>
+  <rect x="62" y="132" width="132" height="24" rx="7" fill="#F1F3FF"/><rect x="72" y="141" width="62" height="6" rx="3" fill="#2D3487"/><rect x="154" y="141" width="30" height="6" rx="3" fill="#FF6524"/>
+  <rect x="62" y="170" width="132" height="20" rx="8" fill="#FFC83D"/>
+  <rect x="72" y="177" width="34" height="6" rx="3" fill="#252B70"/>
+  <rect x="150" y="177" width="34" height="6" rx="3" fill="#252B70"/>
+  <path d="M214 40h70a12 12 0 0 1 12 12v44a12 12 0 0 1-12 12h-38l-18 18v-18h-14a12 12 0 0 1-12-12V52a12 12 0 0 1 12-12z" fill="#7B5CFF"/>
+  <path d="M226 64h46M226 82h30" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="262" cy="168" r="24" fill="#1FAE55"/><path d="M251.92 168l7.199999999999999 7.68 13.919999999999998-15.36" stroke="#FFFFFF" stroke-width="5.76" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" fill="none">
+  <!-- loyalty: a gift with a points star -->
+  <rect x="58" y="98" width="150" height="100" rx="10" fill="#7B5CFF"/>
+  <rect x="46" y="74" width="174" height="34" rx="8" fill="#9A82FF"/>
+  <rect x="120" y="74" width="26" height="124" rx="0" fill="#FFC83D"/>
+  <path d="M133 74c-34 4-52-8-48-24 5-17 36-10 48 24zM133 74c34 4 52-8 48-24-5-17-36-10-48 24z" fill="#FF6524"/>
+  <circle cx="248" cy="82" r="42" fill="#FFC83D"/>
+  <circle cx="248" cy="82" r="33" fill="#FFE08A"/>
+  <path d="M248 58l7.4 15 16.600 2.400-12 11.700 2.800 16.500-14.800-7.800-14.800 7.800 2.800-16.500-12-11.700 16.600-2.400z" fill="#FF6524"/>
+  <circle cx="248" cy="172" r="18" fill="#38A3F5"/>
+  <path d="M248 163v18M239 172h18" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

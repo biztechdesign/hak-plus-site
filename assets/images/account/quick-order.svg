@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 220" fill="none">
+  <!-- quick-order: a product code list and a lightning bolt -->
+  <rect x="40" y="24" width="176" height="172" rx="14" fill="#FFFFFF"/>
+  <rect x="58" y="40" width="86" height="10" rx="5" fill="#252B70"/>
+  <rect x="54" y="62" width="148" height="26" rx="7" fill="#F1F3FF"/><rect x="64" y="72" width="54" height="7" rx="3.5" fill="#2D3487"/><rect x="160" y="68" width="32" height="14" rx="5" fill="#FFE08A"/>
+  <rect x="54" y="94" width="148" height="26" rx="7" fill="#F1F3FF"/><rect x="64" y="104" width="46" height="7" rx="3.5" fill="#2D3487"/><rect x="160" y="100" width="32" height="14" rx="5" fill="#FFD0B5"/>
+  <rect x="54" y="126" width="148" height="26" rx="7" fill="#F1F3FF"/><rect x="64" y="136" width="60" height="7" rx="3.5" fill="#2D3487"/><rect x="160" y="132" width="32" height="14" rx="5" fill="#8EE4AB"/>
+  <rect x="54" y="158" width="148" height="26" rx="7" fill="#F1F3FF"/><rect x="64" y="168" width="40" height="7" rx="3.5" fill="#2D3487"/><rect x="160" y="164" width="32" height="14" rx="5" fill="#A9D8FB"/>
+  <path d="M262 40l-50 80h34l-14 66 58-88h-36z" fill="#FFC83D"/>
+  <path d="M262 40l-50 80h34l20-80z" fill="#FFE08A"/>
+</svg>
