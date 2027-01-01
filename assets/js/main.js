@@ -530,7 +530,7 @@
             summary.innerHTML = `<span class="material-symbols-rounded" aria-hidden="true">error</span><div class="hk-alert__body"><p class="hk-alert__title">${invalid.length} ${invalid.length === 1 ? 'field needs' : 'fields need'} attention</p><ul style="padding-inline-start:1.1rem;margin-block-start:4px">${invalid.map((f) => `<li><a class="hk-link" href="#${f.id}">${escapeHTML(f.dataset.hkName ? f.dataset.hkName.charAt(0).toUpperCase() + f.dataset.hkName.slice(1) : f.name)}</a></li>`).join('')}</ul></div>`;
           } else {
             summary.className = 'hk-alert hk-alert--info';
-            summary.innerHTML = `<span class="material-symbols-rounded" aria-hidden="true">info</span><div class="hk-alert__body"><p class="hk-alert__title">All fields are valid</p><p>This is a design-system demonstration. Nothing has been sent, and no enquiry or quotation has been created.</p></div>`;
+            summary.innerHTML = `<span class="material-symbols-rounded" aria-hidden="true">info</span><div class="hk-alert__body"><p class="hk-alert__title">All fields are valid</p><p>This is a preview. Nothing has been sent.</p></div>`;
           }
           summary.tabIndex = -1;
           summary.focus();
